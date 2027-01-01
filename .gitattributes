@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.au3 text eol=crlf
+*.vtx text eol=crlf
+*.csv -text whitespace=cr-at-eol
+*.bin binary
+*.png binary

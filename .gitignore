@@ -1,0 +1,9 @@
+*.exe
+*.zip
+*.neo
+*.rom
+*.tmp
+*.vtx
+!/Exemples/*.vtx
+/build/
+__pycache__/
